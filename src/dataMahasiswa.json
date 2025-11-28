@@ -1,0 +1,33 @@
+{
+  "skills": [
+    {
+      "name": "ReactJS",
+      "percent": 50,
+      "experience": "Mahir membuat UI interaktif dengan komponen reusable, pengalaman belajar 1 tahun"
+    },
+    {
+      "name": "Django REST Framework",
+      "percent": 60,
+      "experience": "Membangun API handal dan aman, pengalaman belajar 1,5 tahun"
+    },
+    {
+      "name": "Tailwind CSS",
+      "percent": 70,
+      "experience": "Mendesain tampilan responsif modern dengan utility-first CSS, pengalaman belajar 2 tahun"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Web Developer Intern",
+      "company": "UMS IT Lab",
+      "period": "Jan 2024 - Jun 2024",
+      "desc": "Mengerjakan proyek web internal menggunakan ReactJS dan Django REST Framework."
+    },
+    {
+      "title": "Freelance Web Developer",
+      "company": "Self Project",
+      "period": "Jul 2024 - Sekarang",
+      "desc": "Membuat aplikasi web sederhana untuk portfolio pribadi."
+    }
+  ]
+}

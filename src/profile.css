@@ -1,0 +1,144 @@
+.profile-header {
+  padding: 20px;
+}
+
+/* Judul Profile */
+.profile-header .section-title {
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  text-align: left;
+  color: #333;
+}
+
+/* Profile content */
+.profile-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Foto Profil */
+.profile-pic {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #ffc107;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-pic:hover {
+  transform: scale(1.1);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+}
+
+/* Info Profil */
+.profile-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Nama Profil */
+.profile-name {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+/* Kotak info horizontal */
+.info-box-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.info-box {
+  display: inline-block;
+  padding: 8px 14px;
+  background: #f5f5f5;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+  cursor: default;
+  font-weight: bold;
+  width: fit-content;
+}
+
+.info-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+  background: #fffbe6;
+}
+
+/* Info tambahan */
+.normal-info {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+/* Ikon lokasi dan universitas */
+.icon-location {
+  margin-right: 6px;
+  vertical-align: middle;
+  color: #ff5722;
+  font-size: 1.1rem;
+}
+
+.icon-university {
+  margin-right: 6px;
+  vertical-align: middle;
+  color: #3f51b5;
+  font-size: 1.1rem;
+}
+
+/* Tombol Portfolio visual */
+.portfolio-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  padding: 10px 14px;
+  background: #ffc107;
+  color: #000;
+  font-weight: bold;
+  border-radius: 12px;
+  cursor: default; /* non-clickable */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+  width: fit-content;
+}
+
+.portfolio-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+  background: #ffb300;
+}
+
+.portfolio-icon {
+  font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .profile-pic {
+    width: 80px;
+    height: 80px;
+  }
+  .info-box {
+    font-size: 0.9rem;
+    padding: 6px 12px;
+  }
+  .normal-info {
+    font-size: 0.85rem;
+  }
+  .portfolio-button {
+    font-size: 0.9rem;
+    padding: 8px 12px;
+  }
+}
